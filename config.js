@@ -73,9 +73,9 @@ window.CONFIG = {
     enabled: true,
     title: "Venue",
     name: "Noor Muhammad House",
-    address:"Sector F6, Phase 6, Hayatabad, Peshawar",
+    address: "Sector F6, Phase 6, Hayatabad, Peshawar",
     mapUrl:
-      "https://www.google.com/maps/search/?api=1&query=House+527+Street+7+Sector+F6+Phase+6+Hayatabad+Peshawar",
+      "https://www.google.com/maps/place/RESI+D%E2%80%99ELITE+-+Alpine+Luxe+Villa/@33.9183315,73.4346583,17z/data=!3m1!4b1!4m9!3m8!1s0x38dfd792406defc3:0xace3a5704f7835f4!5m2!4m1!1i2!8m2!3d33.9183315!4d73.4372386!16s%2Fg%2F1hf87n_t_?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
   },
   gallery: {
     enabled: true,
@@ -112,7 +112,7 @@ window.CONFIG = {
     enabled: true,
     title: "Kindly Respond",
     method: "whatsapp",
-    target: "+923069225577",
+    target: "+923440939319",
     deadlineText: "by 1 Dec 2026",
     fields: [
       {
